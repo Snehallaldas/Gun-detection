@@ -1,0 +1,9 @@
+numpy
+pandas
+setuptools
+kagglehub
+torch
+opencv-python-headless
+torchvision
+tensorboard
+dvc
